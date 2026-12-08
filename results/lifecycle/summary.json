@@ -1,0 +1,79 @@
+{
+  "run": "qwen-lifecycle-8VMQ6jK0",
+  "fresh_process_pairs": 2,
+  "paired_seeds_per_round": 3,
+  "model": {
+    "declared_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "config_sha256": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+    "block_bytes": 2359296,
+    "vocab_size": 151936
+  },
+  "prompt_tokens": 2048,
+  "blocks_per_scope": 128,
+  "publication_median_of_round_medians": {
+    "stock": {
+      "store_submit_to_available_ms": 36.862604,
+      "logical_publication_GBps": 8.195804,
+      "enginecore_process_cpu_ms": 62.391976,
+      "enginecore_mean_cpu_cores": 1.688156
+    },
+    "protected": {
+      "store_submit_to_available_ms": 364.315487,
+      "logical_publication_GBps": 0.829235,
+      "enginecore_process_cpu_ms": 368.140184,
+      "enginecore_mean_cpu_cores": 1.039572,
+      "from_submit_to_payload_fsync_ms": 348.440669,
+      "protected_payload_worker_cpu_ms": 119.18064
+    }
+  },
+  "paired_round_difference_range_ms": [
+    319.500098,
+    336.799419
+  ],
+  "logical_checkpoint_bytes_per_measured_scope": {
+    "stock": [
+      301989888
+    ],
+    "protected": [
+      302005226
+    ]
+  },
+  "revocation_median_ms_across_nested_scopes": {
+    "wrapped_key_remove_ms": 0.0092,
+    "authority_reference_key_sum_ms": 0.032744,
+    "snapshot_unlink_ms": 12.677485,
+    "snapshot_parent_fsync_ms": 3.408731,
+    "snapshot_unlink_and_parent_fsync_sum_ms": 15.753837
+  },
+  "exact_generation_match": true,
+  "gpu": "NVIDIA GB10, 580.178.04, 12.1",
+  "filesystem": "/dev/nvme0n1p2 ext4",
+  "packages": {
+    "vllm": "0.26.0",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.14.1",
+    "cryptography": "49.0.0",
+    "flashinfer-python": "0.6.14",
+    "flashinfer-cubin": "0.6.14",
+    "quack-kernels": "0.6.1",
+    "nvidia-cutlass-dsl": "4.6.0"
+  },
+  "source_base_commit": "8ea86c76758d76dff525bf5a23af3a22fe17dc21",
+  "serial_checkpoint_request_output_tokens_per_s": {
+    "stock": {
+      "median_of_process_pair_medians_tokens_per_s": 6.030176,
+      "process_pair_median_range_tokens_per_s": [
+        5.960884,
+        6.099469
+      ]
+    },
+    "protected": {
+      "median_of_process_pair_medians_tokens_per_s": 5.766322,
+      "process_pair_median_range_tokens_per_s": [
+        5.635585,
+        5.897058
+      ]
+    }
+  },
+  "power_scope": "nvidia-smi reported GPU power over each engine process phase"
+}

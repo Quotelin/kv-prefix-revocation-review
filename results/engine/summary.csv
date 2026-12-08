@@ -1,0 +1,5 @@
+phase,request,authenticated_blocks,gpu_promoted_blocks,gpu_load_bytes,connector_tokens,computed_tokens,recorded_refusals,gpu_load_samples,scheduler_samples,outcome,engine_error,generated_tokens
+control,control-target-adb7a04c,144,144,339738624,2304,0,0,1,186,generated,,4
+deny-lookup,deny-lookup-target-8fc44995,0,0,0,0,2304,1,0,5,generated,,4
+deny-read,deny-read-target-b11f7c2b,0,0,0,0,2304,1,0,5,generated,,4
+revoked,revoked-target-9e1cc911,0,0,0,0,0,1,0,0,engine_fail_stop,EngineDeadError,0

@@ -1,0 +1,4 @@
+route,processes,measured_seeds_per_process,median_publication_ms,min_round_median_ms,max_round_median_ms,paired_minus_native_ms,paired_minus_native_sync_ms
+native,6,3,78.9379680,45.7130850,80.0726580,,
+native-sync,6,3,101.4375025,80.9495440,124.7573810,37.9581580,
+protected,6,3,370.0281460,344.0369820,391.6222210,292.7877600,261.8089845

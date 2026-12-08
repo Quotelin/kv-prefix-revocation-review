@@ -1,0 +1,127 @@
+[
+  {
+    "seed": 1,
+    "profiles_in_order": [
+      "default",
+      "rowwise"
+    ],
+    "metrics": {
+      "default": {
+        "writer_output_tokens_per_active_second": 0.4831583654661493,
+        "reader_output_tokens_per_active_second": 6.501916395817343,
+        "processes": {
+          "writer": {
+            "driver_pid": 62,
+            "engine_pid": 163
+          },
+          "reader": {
+            "driver_pid": 471,
+            "engine_pid": 521
+          }
+        }
+      },
+      "rowwise": {
+        "writer_output_tokens_per_active_second": 4.088874824340723,
+        "reader_output_tokens_per_active_second": 6.2770500091348245,
+        "processes": {
+          "writer": {
+            "driver_pid": 659,
+            "engine_pid": 709
+          },
+          "reader": {
+            "driver_pid": 865,
+            "engine_pid": 915
+          }
+        }
+      }
+    },
+    "errors": [],
+    "cross_profile_output_differences": {
+      "writer": [],
+      "reader": []
+    },
+    "timing_qualified": true
+  },
+  {
+    "seed": 2,
+    "profiles_in_order": [
+      "rowwise",
+      "default"
+    ],
+    "metrics": {
+      "rowwise": {
+        "writer_output_tokens_per_active_second": 4.20597005152221,
+        "reader_output_tokens_per_active_second": 6.330668686070316,
+        "processes": {
+          "writer": {
+            "driver_pid": 1053,
+            "engine_pid": 1103
+          },
+          "reader": {
+            "driver_pid": 1239,
+            "engine_pid": 1289
+          }
+        }
+      },
+      "default": {
+        "writer_output_tokens_per_active_second": 5.293290651739912,
+        "reader_output_tokens_per_active_second": 6.454265959177382,
+        "processes": {
+          "writer": {
+            "driver_pid": 1427,
+            "engine_pid": 1477
+          },
+          "reader": {
+            "driver_pid": 1613,
+            "engine_pid": 1663
+          }
+        }
+      }
+    },
+    "errors": [],
+    "cross_profile_output_differences": {
+      "writer": [],
+      "reader": [
+        {
+          "session": [
+            "s000",
+            1
+          ],
+          "first_different_output_index": 0,
+          "reference": [
+            198,
+            2529,
+            2529,
+            2529
+          ],
+          "candidate": [
+            319,
+            2529,
+            2529,
+            2529
+          ]
+        },
+        {
+          "session": [
+            "s003",
+            1
+          ],
+          "first_different_output_index": 3,
+          "reference": [
+            198,
+            220,
+            197,
+            1
+          ],
+          "candidate": [
+            198,
+            220,
+            197,
+            3224
+          ]
+        }
+      ]
+    },
+    "timing_qualified": false
+  }
+]

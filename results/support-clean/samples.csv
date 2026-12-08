@@ -1,0 +1,13 @@
+round,policy,placement,endpoint,shared_a_blocks,b_private_blocks,stock_action_ids_equal,ttft_ms,read_blocks,application_read_bytes,read_worker_service_ms,connector_tokens,computed_tokens,gpu_tokens
+1,D0,low,new_session,0,0,True,381.971646,0,0,0.0,0,1787,0
+1,D0,low,same_session_restore,0,111,True,325.775455,111,261885519,229.763865,1776,11,0
+1,D0,high,new_session,0,0,True,387.265654,0,0,0.0,0,1787,0
+1,D0,high,same_session_restore,0,111,True,289.494374,111,261885519,195.133288,1776,11,0
+1,D1,low,new_session,20,0,True,358.14837,20,47185920,39.562124,320,1467,0
+1,D1,low,same_session_restore,20,91,True,321.970308,111,261884859,228.072179,1776,11,0
+1,D1,high,new_session,109,0,True,274.634341,109,257163264,175.956315,1744,43,0
+1,D1,high,same_session_restore,109,2,True,242.814797,111,261881922,149.271036,1776,11,0
+1,D2-user,low,new_session,20,0,True,369.264528,20,47186580,42.470741,320,1467,0
+1,D2-user,low,same_session_restore,20,91,True,333.209002,111,261885519,239.085076,1776,11,0
+1,D2-user,high,new_session,109,0,True,352.235189,109,257166861,251.719721,1744,43,0
+1,D2-user,high,same_session_restore,109,2,True,303.368658,111,261885519,210.812621,1776,11,0

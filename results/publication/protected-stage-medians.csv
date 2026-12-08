@@ -1,0 +1,12 @@
+stage,median_ms,kind
+engine_staging,226.3105400,measured
+aes_gcm_seal,50.6580065,measured
+buffered_write,52.5680050,measured
+payload_fsync,36.4204005,measured
+manifest_serialize_seal,0.0272870,measured
+rename_dir_sync,2.9948730,measured
+reference_generation_publish,10.9951675,measured
+snapshot_bookkeeping,0.7081335,measured
+completion_acknowledgment,1.7670415,measured
+median_aggregation_adjustment,-12.4213085,arithmetic
+protected_total,370.0281460,measured_total

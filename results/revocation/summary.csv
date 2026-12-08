@@ -1,0 +1,4 @@
+attempt,repeat,qualified,driver_and_engine_fresh,old_A_ticket_denied,A_private_references_retired,A_private_mirror_removed,A_ciphertext_unchanged,reader_requests
+isolation-McaDFrSn,repeat-1,True,True,True,16,True,True,4
+isolation-McaDFrSn,repeat-2,True,True,True,16,True,True,4
+isolation-McaDFrSn,repeat-3,True,True,True,16,True,True,4

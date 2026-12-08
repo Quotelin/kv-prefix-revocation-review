@@ -1,0 +1,9 @@
+{
+  "raw_run": "publication-N6rDQM6q",
+  "qualified_process_triplets": 6,
+  "paired_seed_triplets": 18,
+  "fresh_engine_processes": 18,
+  "exact_token_agreement": true,
+  "every_protected_seed_reconciles_in_integer_nanoseconds": true,
+  "stage_median_aggregation_adjustment_ms": "-12.4213085"
+}

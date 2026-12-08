@@ -1,0 +1,57 @@
+{
+  "run": "work",
+  "model": {
+    "declared_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "config_sha256": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+    "block_bytes": 2359296,
+    "vocab_size": 151936
+  },
+  "prompt_tokens": 2048,
+  "process_pairs": 8,
+  "restore_processes": 16,
+  "recompute_processes": 8,
+  "shared_populate_processes": 2,
+  "seeds_nested_in_each_process_pair": 3,
+  "median_round_ttft_ms": {
+    "stock-restore": 126.735357,
+    "managed-restore": 246.382576,
+    "recompute": 424.5903
+  },
+  "median_round_paired_managed_minus_stock_ms": 118.538913,
+  "round_paired_difference_range_ms": [
+    91.155083,
+    134.475365
+  ],
+  "round_paired_median_difference_by_order_ms": {
+    "managed": 117.244274,
+    "stock": 118.538913
+  },
+  "order_stratified_bootstrap_95_percent_band_ms": [
+    108.606969,
+    127.256663
+  ],
+  "bootstrap_unit": "median paired seed difference per fresh process pair, stratified by restore order",
+  "exact_outputs_and_promotion_counts_each_round": true,
+  "per_restore_promotion_blocks": {
+    "stock-restore": 128,
+    "managed-restore": 128,
+    "recompute": 0
+  },
+  "source_base_commit": "8a6d017980187022950d94f4d3c149aa0770fbd7",
+  "engine_config_sha256": "24c43ed5ff23ebe6f5b2fa9e02ffbf05aa543d7edadf6e4dbffe967d50a74cce",
+  "repeat_config_sha256": "f91f857acc1949182d462bd07dfa5c1228f4c115d1934c8986ac9d521c22d99b",
+  "stock_population_record_sha256": "a396e3d112091d1903de776560a2de47b15d86583dbc106162605a8f4238effc",
+  "managed_population_record_sha256": "2633975254d2079439db4c338f708c7546865917256fd8f9653ea1d01ad36a72",
+  "gpu": "NVIDIA GB10, 580.178.04, 12.1",
+  "filesystem": "/dev/nvme0n1p2 ext4",
+  "packages": {
+    "vllm": "0.26.0",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.14.1",
+    "cryptography": "49.0.0",
+    "flashinfer-python": "0.6.14",
+    "flashinfer-cubin": "0.6.14",
+    "quack-kernels": "0.6.1",
+    "nvidia-cutlass-dsl": "4.6.0"
+  }
+}

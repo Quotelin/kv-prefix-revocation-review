@@ -1,0 +1,69 @@
+{
+  "pairs": 12,
+  "snapshot_bytes": 301995580,
+  "metrics_ms": {
+    "publication_ms": {
+      "copy_median": 83.6466945,
+      "aes_gcm_median": 130.4408305,
+      "paired_delta_median": 44.9892215,
+      "paired_delta_range": [
+        30.75096099999999,
+        65.31544699999999
+      ]
+    },
+    "seal_or_copy_ms": {
+      "copy_median": 10.369463499999998,
+      "aes_gcm_median": 48.712481,
+      "paired_delta_median": 38.396972500000004,
+      "paired_delta_range": [
+        37.712545,
+        41.514966
+      ]
+    },
+    "payload_fsync_ms": {
+      "copy_median": 28.470632,
+      "aes_gcm_median": 36.6992955,
+      "paired_delta_median": 2.664327499999997,
+      "paired_delta_range": [
+        -9.320498999999998,
+        16.298142
+      ]
+    },
+    "directory_fsync_ms": {
+      "copy_median": 3.1351025000000003,
+      "aes_gcm_median": 3.1211345,
+      "paired_delta_median": -0.06448750000000003,
+      "paired_delta_range": [
+        -1.4505719999999998,
+        1.0512770000000002
+      ]
+    },
+    "other_ms": {
+      "copy_median": 41.754168,
+      "aes_gcm_median": 43.019501000000005,
+      "paired_delta_median": 1.5236209999999986,
+      "paired_delta_range": [
+        0.1873689999999968,
+        19.135455
+      ]
+    },
+    "warm_restore_ms": {
+      "copy_median": 82.8911205,
+      "aes_gcm_median": 123.13880499999999,
+      "paired_delta_median": 40.2404595,
+      "paired_delta_range": [
+        31.040240999999995,
+        42.44259100000001
+      ]
+    },
+    "open_or_copy_ms": {
+      "copy_median": 70.635718,
+      "aes_gcm_median": 110.674927,
+      "paired_delta_median": 39.939751,
+      "paired_delta_range": [
+        30.693525000000008,
+        42.399252000000004
+      ]
+    }
+  }
+}

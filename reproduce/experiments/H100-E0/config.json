@@ -1,0 +1,14 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "dtype": "bfloat16",
+  "prompt_lengths": [2048, 8192],
+  "prompt_seeds": [11, 23, 37],
+  "warmup_seed": 1701,
+  "generation_tokens": 4,
+  "gpu_memory_utilization": 0.48,
+  "num_gpu_blocks": 1536,
+  "cpu_tier_bytes": 8589934592,
+  "block_size": 16,
+  "power_sampling_interval_ms": 100
+}

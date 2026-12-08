@@ -1,0 +1,17 @@
+{
+  "boundary": "CPU slot adapter; injected verifier errors; pre-copy assertion",
+  "cases": {
+    "record integrity": {
+      "passed": true
+    },
+    "session identity": {
+      "passed": true
+    },
+    "generation": {
+      "passed": true
+    },
+    "manifest context": {
+      "passed": true
+    }
+  }
+}

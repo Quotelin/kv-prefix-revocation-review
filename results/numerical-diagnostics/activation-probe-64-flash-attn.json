@@ -1,0 +1,807 @@
+{
+  "plan": {
+    "sessions": 64,
+    "prefix_tokens": 2048,
+    "policy": "D0",
+    "seeds": [
+      1
+    ],
+    "gpu_probe": true,
+    "layer_probe": true,
+    "probe_sessions": "s020,s022,s043",
+    "memory": false,
+    "pre_forward": "1",
+    "batch_invariant": "1",
+    "replicates": [
+      1
+    ],
+    "phase_timeout_seconds": 1800,
+    "gpu": "NVIDIA GB10",
+    "cuda_reported_total_bytes": 130661068800,
+    "archives": {
+      "1": "experiments/SPARK-E7-SCALE/results/raw/matrix-EXopHgEo/scale-64-2048-1-5aokq7d8/D0"
+    }
+  },
+  "uninstrumented_outputs_match_for_both_routes": true,
+  "authenticated_read_tokens_per_focal_request": 2304,
+  "cases": {
+    "s020": {
+      "outputs": [
+        [
+          198,
+          197,
+          197,
+          3224
+        ],
+        [
+          198,
+          197,
+          197,
+          3224
+        ]
+      ],
+      "first_different_generation_index": null,
+      "gpu_kv_before_last_query_vs_full_prefill": {
+        "different_blocks": 0,
+        "different_blocks_before_last": 0,
+        "first_layer_block": null,
+        "different_layer_blocks": []
+      },
+      "gpu_kv_after_last_query_vs_full_prefill": {
+        "different_blocks": 33,
+        "different_blocks_before_last": 0,
+        "first_layer_block": [
+          3,
+          143
+        ],
+        "different_layer_blocks": [
+          [
+            3,
+            143
+          ],
+          [
+            4,
+            143
+          ],
+          [
+            5,
+            143
+          ],
+          [
+            6,
+            143
+          ],
+          [
+            7,
+            143
+          ],
+          [
+            8,
+            143
+          ],
+          [
+            9,
+            143
+          ],
+          [
+            10,
+            143
+          ],
+          [
+            11,
+            143
+          ],
+          [
+            12,
+            143
+          ],
+          [
+            13,
+            143
+          ],
+          [
+            14,
+            143
+          ],
+          [
+            15,
+            143
+          ],
+          [
+            16,
+            143
+          ],
+          [
+            17,
+            143
+          ],
+          [
+            18,
+            143
+          ],
+          [
+            19,
+            143
+          ],
+          [
+            20,
+            143
+          ],
+          [
+            21,
+            143
+          ],
+          [
+            22,
+            143
+          ],
+          [
+            23,
+            143
+          ],
+          [
+            24,
+            143
+          ],
+          [
+            25,
+            143
+          ],
+          [
+            26,
+            143
+          ],
+          [
+            27,
+            143
+          ],
+          [
+            28,
+            143
+          ],
+          [
+            29,
+            143
+          ],
+          [
+            30,
+            143
+          ],
+          [
+            31,
+            143
+          ],
+          [
+            32,
+            143
+          ],
+          [
+            33,
+            143
+          ],
+          [
+            34,
+            143
+          ],
+          [
+            35,
+            143
+          ]
+        ]
+      },
+      "aligned_steps": [
+        {
+          "step": 0,
+          "history": [],
+          "scheduled_queries": [
+            2304,
+            1
+          ],
+          "position": 2303,
+          "candidate_logits_compute_disk": {
+            "198": [
+              12.5625,
+              12.5625
+            ],
+            "16": [
+              8.6875,
+              8.75
+            ],
+            "17": [
+              9.0,
+              9.0
+            ],
+            "197": [
+              10.3125,
+              10.3125
+            ],
+            "319": [
+              11.4375,
+              11.5
+            ],
+            "2529": [
+              11.25,
+              11.25
+            ]
+          },
+          "activation_sha256": [
+            "635226849cb40dc13d12980ec5f8aef5b3cf0d92e729d8dab23510443ca529d6",
+            "3c27a3dcff8b272ca4d703b8c93e0f590223779d9d2c460272018d00be35e229"
+          ],
+          "first_differing_activation": {
+            "layer_and_stage": "02.decoder",
+            "different_elements": 152,
+            "total_elements": 4096,
+            "max_abs_difference": 0.001953125
+          },
+          "differing_layers_by_stage": {
+            "decoder": 34,
+            "input_norm": 33,
+            "qkv": 33,
+            "q_norm": 33,
+            "k_norm": 33,
+            "q_rope": 33,
+            "k_rope": 33,
+            "attention": 33,
+            "output_projection": 33,
+            "residual": 33
+          }
+        },
+        {
+          "step": 1,
+          "history": [
+            198
+          ],
+          "scheduled_queries": [
+            1,
+            1
+          ],
+          "position": 2304,
+          "candidate_logits_compute_disk": {
+            "197": [
+              11.375,
+              11.375
+            ],
+            "16": [
+              8.25,
+              8.25
+            ],
+            "17": [
+              8.1875,
+              8.1875
+            ],
+            "198": [
+              9.0,
+              8.9375
+            ],
+            "319": [
+              9.5,
+              9.5625
+            ],
+            "2529": [
+              11.375,
+              11.375
+            ]
+          },
+          "activation_sha256": [
+            "a1b7155d97553f1f5b2ea173dcd3aa1b5dd5480b9fd1179d826c38ef6de35d1b",
+            "0d984e2f4ccfb04f4630a6a027839c64fe304fc348bfda0d60697c411fdf8e0f"
+          ],
+          "first_differing_activation": {
+            "layer_and_stage": "03.attention",
+            "different_elements": 219,
+            "total_elements": 4096,
+            "max_abs_difference": 0.0009765625
+          },
+          "differing_layers_by_stage": {
+            "attention": 33,
+            "output_projection": 33,
+            "decoder": 33,
+            "residual": 33,
+            "input_norm": 32,
+            "qkv": 32,
+            "q_norm": 32,
+            "k_norm": 32,
+            "q_rope": 32,
+            "k_rope": 32
+          }
+        }
+      ]
+    },
+    "s022": {
+      "outputs": [
+        [
+          198,
+          2529,
+          2529,
+          2529
+        ],
+        [
+          198,
+          197,
+          197,
+          3224
+        ]
+      ],
+      "first_different_generation_index": 1,
+      "gpu_kv_before_last_query_vs_full_prefill": {
+        "different_blocks": 0,
+        "different_blocks_before_last": 0,
+        "first_layer_block": null,
+        "different_layer_blocks": []
+      },
+      "gpu_kv_after_last_query_vs_full_prefill": {
+        "different_blocks": 34,
+        "different_blocks_before_last": 0,
+        "first_layer_block": [
+          2,
+          143
+        ],
+        "different_layer_blocks": [
+          [
+            2,
+            143
+          ],
+          [
+            3,
+            143
+          ],
+          [
+            4,
+            143
+          ],
+          [
+            5,
+            143
+          ],
+          [
+            6,
+            143
+          ],
+          [
+            7,
+            143
+          ],
+          [
+            8,
+            143
+          ],
+          [
+            9,
+            143
+          ],
+          [
+            10,
+            143
+          ],
+          [
+            11,
+            143
+          ],
+          [
+            12,
+            143
+          ],
+          [
+            13,
+            143
+          ],
+          [
+            14,
+            143
+          ],
+          [
+            15,
+            143
+          ],
+          [
+            16,
+            143
+          ],
+          [
+            17,
+            143
+          ],
+          [
+            18,
+            143
+          ],
+          [
+            19,
+            143
+          ],
+          [
+            20,
+            143
+          ],
+          [
+            21,
+            143
+          ],
+          [
+            22,
+            143
+          ],
+          [
+            23,
+            143
+          ],
+          [
+            24,
+            143
+          ],
+          [
+            25,
+            143
+          ],
+          [
+            26,
+            143
+          ],
+          [
+            27,
+            143
+          ],
+          [
+            28,
+            143
+          ],
+          [
+            29,
+            143
+          ],
+          [
+            30,
+            143
+          ],
+          [
+            31,
+            143
+          ],
+          [
+            32,
+            143
+          ],
+          [
+            33,
+            143
+          ],
+          [
+            34,
+            143
+          ],
+          [
+            35,
+            143
+          ]
+        ]
+      },
+      "aligned_steps": [
+        {
+          "step": 0,
+          "history": [],
+          "scheduled_queries": [
+            2304,
+            1
+          ],
+          "position": 2303,
+          "candidate_logits_compute_disk": {
+            "198": [
+              11.75,
+              11.8125
+            ],
+            "16": [
+              9.1875,
+              9.1875
+            ],
+            "17": [
+              9.3125,
+              9.375
+            ],
+            "197": [
+              10.1875,
+              10.25
+            ],
+            "319": [
+              11.625,
+              11.6875
+            ],
+            "2529": [
+              11.6875,
+              11.75
+            ]
+          },
+          "activation_sha256": [
+            "411cc3869b0e067525fb79acd62ab7f0330dc0913c4de1f1c5e4187df025dbaa",
+            "286b13ad1426ffabfdc4701045c88a88cf477e14b58441d8c186ba5fab41dfee"
+          ],
+          "first_differing_activation": {
+            "layer_and_stage": "01.decoder",
+            "different_elements": 768,
+            "total_elements": 4096,
+            "max_abs_difference": 0.0009765625
+          },
+          "differing_layers_by_stage": {
+            "decoder": 35,
+            "input_norm": 34,
+            "qkv": 34,
+            "q_norm": 34,
+            "k_norm": 34,
+            "q_rope": 34,
+            "k_rope": 34,
+            "attention": 34,
+            "output_projection": 34,
+            "residual": 34
+          }
+        },
+        {
+          "step": 1,
+          "history": [
+            198
+          ],
+          "scheduled_queries": [
+            1,
+            1
+          ],
+          "position": 2304,
+          "candidate_logits_compute_disk": {
+            "197": [
+              11.1875,
+              11.25
+            ],
+            "2529": [
+              11.25,
+              11.25
+            ],
+            "16": [
+              8.375,
+              8.4375
+            ],
+            "17": [
+              8.1875,
+              8.25
+            ],
+            "198": [
+              8.5,
+              8.5
+            ],
+            "319": [
+              9.9375,
+              9.9375
+            ]
+          },
+          "activation_sha256": [
+            "31a94d50fc33a2207722aa0ce304dc98b738cede5792b7528eee055d04042547",
+            "a5ae6ecddd7ac53f4fe9f296e6894e2ca792063a3d4342647ea16235dd4273ab"
+          ],
+          "first_differing_activation": {
+            "layer_and_stage": "02.attention",
+            "different_elements": 89,
+            "total_elements": 4096,
+            "max_abs_difference": 0.000244140625
+          },
+          "differing_layers_by_stage": {
+            "attention": 34,
+            "output_projection": 34,
+            "decoder": 34,
+            "residual": 34,
+            "input_norm": 33,
+            "qkv": 33,
+            "q_norm": 33,
+            "k_norm": 33,
+            "q_rope": 33,
+            "k_rope": 33
+          }
+        }
+      ]
+    },
+    "s043": {
+      "outputs": [
+        [
+          319,
+          2529,
+          2529,
+          2529
+        ],
+        [
+          198,
+          2529,
+          2529,
+          2529
+        ]
+      ],
+      "first_different_generation_index": 0,
+      "gpu_kv_before_last_query_vs_full_prefill": {
+        "different_blocks": 0,
+        "different_blocks_before_last": 0,
+        "first_layer_block": null,
+        "different_layer_blocks": []
+      },
+      "gpu_kv_after_last_query_vs_full_prefill": {
+        "different_blocks": 29,
+        "different_blocks_before_last": 0,
+        "first_layer_block": [
+          7,
+          143
+        ],
+        "different_layer_blocks": [
+          [
+            7,
+            143
+          ],
+          [
+            8,
+            143
+          ],
+          [
+            9,
+            143
+          ],
+          [
+            10,
+            143
+          ],
+          [
+            11,
+            143
+          ],
+          [
+            12,
+            143
+          ],
+          [
+            13,
+            143
+          ],
+          [
+            14,
+            143
+          ],
+          [
+            15,
+            143
+          ],
+          [
+            16,
+            143
+          ],
+          [
+            17,
+            143
+          ],
+          [
+            18,
+            143
+          ],
+          [
+            19,
+            143
+          ],
+          [
+            20,
+            143
+          ],
+          [
+            21,
+            143
+          ],
+          [
+            22,
+            143
+          ],
+          [
+            23,
+            143
+          ],
+          [
+            24,
+            143
+          ],
+          [
+            25,
+            143
+          ],
+          [
+            26,
+            143
+          ],
+          [
+            27,
+            143
+          ],
+          [
+            28,
+            143
+          ],
+          [
+            29,
+            143
+          ],
+          [
+            30,
+            143
+          ],
+          [
+            31,
+            143
+          ],
+          [
+            32,
+            143
+          ],
+          [
+            33,
+            143
+          ],
+          [
+            34,
+            143
+          ],
+          [
+            35,
+            143
+          ]
+        ]
+      },
+      "aligned_steps": [
+        {
+          "step": 0,
+          "history": [],
+          "scheduled_queries": [
+            2304,
+            1
+          ],
+          "position": 2303,
+          "candidate_logits_compute_disk": {
+            "198": [
+              11.4375,
+              11.4375
+            ],
+            "319": [
+              11.5,
+              11.4375
+            ],
+            "16": [
+              8.5,
+              8.5
+            ],
+            "17": [
+              8.75,
+              8.75
+            ],
+            "197": [
+              8.8125,
+              8.8125
+            ],
+            "2529": [
+              11.1875,
+              11.1875
+            ]
+          },
+          "activation_sha256": [
+            "5b0ad65cda598d3d6769fe49c695e28492f14237e19268b435efb24b8a77f940",
+            "98c4d863014d90b30d77858a2c4109465a57ab69dae9abdb1962768f7c6bb6d5"
+          ],
+          "first_differing_activation": {
+            "layer_and_stage": "07.input_norm",
+            "different_elements": 2,
+            "total_elements": 4096,
+            "max_abs_difference": 0.00048828125
+          },
+          "differing_layers_by_stage": {
+            "input_norm": 29,
+            "qkv": 29,
+            "q_norm": 29,
+            "k_norm": 29,
+            "q_rope": 29,
+            "k_rope": 29,
+            "attention": 29,
+            "output_projection": 29,
+            "decoder": 29,
+            "residual": 29
+          }
+        }
+      ]
+    }
+  }
+}

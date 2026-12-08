@@ -1,0 +1,29 @@
+[
+  {
+    "id": "pairing",
+    "tag": "Cobalt pairing article",
+    "turns": [
+      {"user": "The display gives three short amber pulses. The companion app's device list is blank. What initial action should I take?", "assistant": "RESCAN_DEVICE_LIST"},
+      {"user": "After a fresh scan I now see two entries called LumenDesk. Their temporary colors differ. What should I check before choosing?", "assistant": "MATCH_COLOR_CODE"},
+      {"user": "I closed the pairing pane and during a new pairing attempt the three amber pulses came back. The local app list is empty again. Which action applies now?", "assistant": "RESCAN_DEVICE_LIST"}
+    ]
+  },
+  {
+    "id": "history",
+    "tag": "Violet timeline article",
+    "turns": [
+      {"user": "The display's reading has a newer timestamp than the reading in the companion app. What should I do first?", "assistant": "REFRESH_APP_VIEW"},
+      {"user": "The timestamps now agree after refreshing. The display shows a C suffix but the app shows an F suffix. Which check is appropriate?", "assistant": "CHECK_UNIT_LABELS"},
+      {"user": "Both panes show the same unit and current readings sync. The app's time zone is correct, but the day's summary still appears under yesterday. What should I inspect now?", "assistant": "CHECK_DISPLAY_ZONE"}
+    ]
+  },
+  {
+    "id": "reminders",
+    "tag": "Amber reminder article",
+    "turns": [
+      {"user": "The reminder edit control is greyed out, and the moon icon is showing. Which check should I make first?", "assistant": "CHECK_QUIET_SCHEDULE"},
+      {"user": "The moon icon has disappeared, but reminders still cannot be edited in the app. I am on the read-only history page. What should I open?", "assistant": "OPEN_SETTINGS_VIEW"},
+      {"user": "Editing works in settings now. The text is hard to read when the lid is partly closed. What display setting should I check?", "assistant": "CHECK_BRIGHTNESS"}
+    ]
+  }
+]

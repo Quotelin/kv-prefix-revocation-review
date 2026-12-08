@@ -1,0 +1,317 @@
+[
+  {
+    "sessions": "16",
+    "prefix_tokens": "2048",
+    "seed": "1",
+    "writer_reader_counts": {
+      "D0": 2,
+      "D1": 2,
+      "D2-user": 2
+    },
+    "cross_policy_counts": {
+      "D1": {
+        "writer": 0,
+        "reader": 0
+      },
+      "D2-user": {
+        "writer": 0,
+        "reader": 0
+      }
+    },
+    "source": "experiments/SPARK-E7-SCALE/results/raw/matrix-mfCvVnfz/scale-16-2048-1-x48b2z9q/output-comparison.json"
+  },
+  {
+    "sessions": "64",
+    "prefix_tokens": "2048",
+    "seed": "1",
+    "writer_reader_counts": {
+      "D0": 7,
+      "D1": 7,
+      "D2-user": 7
+    },
+    "cross_policy_counts": {
+      "D1": {
+        "writer": 0,
+        "reader": 0
+      },
+      "D2-user": {
+        "writer": 0,
+        "reader": 0
+      }
+    },
+    "source": "experiments/SPARK-E7-SCALE/results/raw/matrix-EXopHgEo/scale-64-2048-1-5aokq7d8/output-comparison.json"
+  },
+  {
+    "sessions": "64",
+    "prefix_tokens": "8192",
+    "seed": "1",
+    "writer_reader_counts": {
+      "D0": 2,
+      "D1": 2,
+      "D2-user": 2
+    },
+    "cross_policy_counts": {
+      "D1": {
+        "writer": 0,
+        "reader": 0
+      },
+      "D2-user": {
+        "writer": 0,
+        "reader": 0
+      }
+    },
+    "source": "experiments/SPARK-E7-SCALE/results/raw/matrix-T1JuECKj/scale-64-8192-1-s_54k5gy/output-comparison.json"
+  },
+  {
+    "sessions": "16",
+    "prefix_tokens": "32768",
+    "seed": "1",
+    "writer_reader_counts": {
+      "D0": 2,
+      "D1": 2,
+      "D2-user": 2
+    },
+    "cross_policy_counts": {
+      "D1": {
+        "writer": 0,
+        "reader": 0
+      },
+      "D2-user": {
+        "writer": 0,
+        "reader": 0
+      }
+    },
+    "source": "experiments/SPARK-E7-SCALE/results/raw/matrix-oEbdxDNR/scale-16-32768-1-su2n2fiz/output-comparison.json"
+  },
+  {
+    "sessions": "64",
+    "prefix_tokens": "32768",
+    "seed": "1",
+    "writer_reader_counts": {
+      "D0": 3,
+      "D1": 3,
+      "D2-user": 3
+    },
+    "cross_policy_counts": {
+      "D1": {
+        "writer": 0,
+        "reader": 0
+      },
+      "D2-user": {
+        "writer": 0,
+        "reader": 0
+      }
+    },
+    "source": "experiments/SPARK-E7-SCALE/results/raw/matrix-BM29dTyE/scale-64-32768-1-_i2n85w_/output-comparison.json"
+  },
+  {
+    "sessions": "64",
+    "prefix_tokens": "2048",
+    "seed": "2",
+    "writer_reader_counts": {
+      "D0": 4,
+      "D1": 4,
+      "D2-user": 4
+    },
+    "cross_policy_counts": {
+      "D1": {
+        "writer": 0,
+        "reader": 0
+      },
+      "D2-user": {
+        "writer": 0,
+        "reader": 0
+      }
+    },
+    "source": "experiments/SPARK-E7-SCALE/results/raw/matrix-6ykQPZwk/scale-64-2048-2-icgy0aeg/output-comparison.json"
+  },
+  {
+    "sessions": "64",
+    "prefix_tokens": "8192",
+    "seed": "2",
+    "writer_reader_counts": {
+      "D0": 1,
+      "D1": 1,
+      "D2-user": 1
+    },
+    "cross_policy_counts": {
+      "D1": {
+        "writer": 0,
+        "reader": 0
+      },
+      "D2-user": {
+        "writer": 0,
+        "reader": 0
+      }
+    },
+    "source": "experiments/SPARK-E7-SCALE/results/raw/matrix-FvC5Pbcg/scale-64-8192-2-pf6yjs6s/output-comparison.json"
+  },
+  {
+    "sessions": "16",
+    "prefix_tokens": "32768",
+    "seed": "2",
+    "writer_reader_counts": {
+      "D0": 1,
+      "D1": 1,
+      "D2-user": 1
+    },
+    "cross_policy_counts": {
+      "D1": {
+        "writer": 0,
+        "reader": 0
+      },
+      "D2-user": {
+        "writer": 0,
+        "reader": 0
+      }
+    },
+    "source": "experiments/SPARK-E7-SCALE/results/raw/matrix-m9SXdw7d/scale-16-32768-2-p382g4ju/output-comparison.json"
+  },
+  {
+    "sessions": "64",
+    "prefix_tokens": "32768",
+    "seed": "2",
+    "writer_reader_counts": {
+      "D0": 4,
+      "D1": 4,
+      "D2-user": 4
+    },
+    "cross_policy_counts": {
+      "D1": {
+        "writer": 0,
+        "reader": 0
+      },
+      "D2-user": {
+        "writer": 0,
+        "reader": 0
+      }
+    },
+    "source": "experiments/SPARK-E7-SCALE/results/raw/matrix-cKZUHC1i/scale-64-32768-2-p4ed10l9/output-comparison.json"
+  },
+  {
+    "sessions": "64",
+    "prefix_tokens": "2048",
+    "seed": "3",
+    "writer_reader_counts": {
+      "D0": 4,
+      "D1": 4,
+      "D2-user": 4
+    },
+    "cross_policy_counts": {
+      "D1": {
+        "writer": 0,
+        "reader": 0
+      },
+      "D2-user": {
+        "writer": 0,
+        "reader": 0
+      }
+    },
+    "source": "experiments/SPARK-E7-SCALE/results/raw/matrix-ujEqXHM3/scale-64-2048-3-dq6g66cm/output-comparison.json"
+  },
+  {
+    "sessions": "4",
+    "prefix_tokens": "8192",
+    "seed": "3",
+    "writer_reader_counts": {
+      "D0": 1,
+      "D1": 1,
+      "D2-user": 1
+    },
+    "cross_policy_counts": {
+      "D1": {
+        "writer": 0,
+        "reader": 0
+      },
+      "D2-user": {
+        "writer": 0,
+        "reader": 0
+      }
+    },
+    "source": "experiments/SPARK-E7-SCALE/results/raw/matrix-GoyQbJtA/scale-4-8192-3-7s_a1oz6/output-comparison.json"
+  },
+  {
+    "sessions": "16",
+    "prefix_tokens": "8192",
+    "seed": "3",
+    "writer_reader_counts": {
+      "D0": 1,
+      "D1": 1,
+      "D2-user": 1
+    },
+    "cross_policy_counts": {
+      "D1": {
+        "writer": 0,
+        "reader": 0
+      },
+      "D2-user": {
+        "writer": 0,
+        "reader": 0
+      }
+    },
+    "source": "experiments/SPARK-E7-SCALE/results/raw/matrix-ezxqFcjg/scale-16-8192-3-k89u_pgx/output-comparison.json"
+  },
+  {
+    "sessions": "64",
+    "prefix_tokens": "8192",
+    "seed": "3",
+    "writer_reader_counts": {
+      "D0": 3,
+      "D1": 3,
+      "D2-user": 3
+    },
+    "cross_policy_counts": {
+      "D1": {
+        "writer": 0,
+        "reader": 0
+      },
+      "D2-user": {
+        "writer": 0,
+        "reader": 0
+      }
+    },
+    "source": "experiments/SPARK-E7-SCALE/results/raw/matrix-iDIZ3Bus/scale-64-8192-3-yk2r0twh/output-comparison.json"
+  },
+  {
+    "sessions": "16",
+    "prefix_tokens": "32768",
+    "seed": "3",
+    "writer_reader_counts": {
+      "D0": 1,
+      "D1": 1,
+      "D2-user": 1
+    },
+    "cross_policy_counts": {
+      "D1": {
+        "writer": 0,
+        "reader": 0
+      },
+      "D2-user": {
+        "writer": 0,
+        "reader": 0
+      }
+    },
+    "source": "experiments/SPARK-E7-SCALE/results/raw/matrix-9RZ3C0c8/scale-16-32768-3-jnszfu2c/output-comparison.json"
+  },
+  {
+    "sessions": "64",
+    "prefix_tokens": "32768",
+    "seed": "3",
+    "writer_reader_counts": {
+      "D0": 3,
+      "D1": 3,
+      "D2-user": 3
+    },
+    "cross_policy_counts": {
+      "D1": {
+        "writer": 0,
+        "reader": 0
+      },
+      "D2-user": {
+        "writer": 0,
+        "reader": 0
+      }
+    },
+    "source": "experiments/SPARK-E7-SCALE/results/raw/matrix-uNHo1gNF/scale-64-32768-3-q56h_u5c/output-comparison.json"
+  }
+]

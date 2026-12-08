@@ -1,0 +1,8 @@
+{
+  "run": "rejection-vnoBmdNf",
+  "independent_engine_processes": 5,
+  "qualified_reader_cases": 4,
+  "checkpoint_sha256": "2b2f0b636ed8ded4d0dde7b40e43bb0c85f49354d002a830879dbed6b6708d24",
+  "checkpoint_files_unchanged": true,
+  "scope": "normal synthetic checkpoint; controlled rejection and real authority retirement"
+}

@@ -1,0 +1,3 @@
+candidate,baseline,triplets,confidence_percent,resamples,paired_median_ms,order_stratified_lower_ms,order_stratified_upper_ms
+native-sync,native,6,95,729,37.9581580,4.3524614,44.8614664
+protected,native-sync,6,95,729,261.8089845,255.5363267,277.4211775

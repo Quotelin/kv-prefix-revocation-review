@@ -1,0 +1,19 @@
+{
+  "pairs_attempted": 2,
+  "pairs_qualified": 1,
+  "metrics": {
+    "writer": {
+      "paired_throughput_change_percent": [
+        746.2804572152637
+      ],
+      "median": 746.2804572152637
+    },
+    "reader": {
+      "paired_throughput_change_percent": [
+        -3.4584632128948023
+      ],
+      "median": -3.4584632128948023
+    }
+  },
+  "scope": "serial active request throughput, including prefill, decode and restore"
+}

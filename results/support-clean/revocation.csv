@@ -1,0 +1,7 @@
+round,policy,placement,private_refs_denied,mirror_removed,ticket_denied,retained_ciphertext_unchanged,coordinator_elapsed_ms
+1,D0,low,111,True,True,True,0.546691
+1,D0,high,111,True,True,True,0.421794
+1,D1,low,91,True,True,True,0.408082
+1,D1,high,2,True,True,True,0.375057
+1,D2-user,low,91,True,True,True,0.435376
+1,D2-user,high,2,True,True,True,0.385728

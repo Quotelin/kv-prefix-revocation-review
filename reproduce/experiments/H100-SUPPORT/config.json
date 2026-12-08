@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "dtype": "bfloat16",
+  "block_tokens": 16,
+  "max_model_len": 4096,
+  "max_generated_tokens": 16,
+  "gpu_memory_utilization": 0.48,
+  "num_gpu_blocks": 1536,
+  "cpu_tier_bytes": 8589934592,
+  "variants": ["low", "high"]
+}

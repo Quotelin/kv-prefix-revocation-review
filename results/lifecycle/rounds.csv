@@ -1,0 +1,3 @@
+round,first,paired_seeds,stock_median_ms,protected_median_ms,median_seed_paired_protected_minus_stock_ms
+1,stock,3,37.623694,357.760961,319.500098
+2,protected,3,36.101514,370.870013,336.799419

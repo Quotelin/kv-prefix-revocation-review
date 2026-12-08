@@ -1,0 +1,20 @@
+{
+  "raw_run": "qwen-balanced-eVcv1kEI",
+  "independent_process_pairs": 8,
+  "matched_seed_triplets": 24,
+  "observed_engine_processes": 26,
+  "all_seeds_exact_with_three_routes_and_prior_cohort": true,
+  "expected_promotions_verified_per_request": true,
+  "primary_endpoint": "paired protected filesystem restore minus recompute TTFT",
+  "median_ms": -178.2361525,
+  "observed_range_ms": [
+    -201.153667,
+    -164.488337
+  ],
+  "pairs_faster_than_recompute": 8,
+  "order_stratified_bootstrap_95_percent_interval_ms": [
+    -197.758613,
+    -165.85835
+  ],
+  "scope": "one Spark, fixed fixture and storage protocol; prior cohort is separate"
+}

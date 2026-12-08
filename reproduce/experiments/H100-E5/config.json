@@ -1,0 +1,26 @@
+{
+  "vllm": "0.26.0",
+  "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "prompt_seeds": [11, 23, 37],
+  "warmup_seed": 1701,
+  "dtype": "bfloat16",
+  "block_tokens": 16,
+  "models": {
+    "toy": {
+      "prompt_tokens": 240,
+      "generation_tokens": 4,
+      "max_model_len": 512,
+      "gpu_memory_utilization": 0.05,
+      "gpu_blocks": 32,
+      "cpu_tier_bytes": 8388608
+    },
+    "qwen": {
+      "prompt_tokens": 2048,
+      "generation_tokens": 4,
+      "max_model_len": 2064,
+      "gpu_memory_utilization": 0.48,
+      "gpu_blocks": 256,
+      "cpu_tier_bytes": 8589934592
+    }
+  }
+}

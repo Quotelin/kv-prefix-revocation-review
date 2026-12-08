@@ -1,0 +1,31 @@
+{
+  "raw_records_retained_locally": true,
+  "scoped_results_rebuilt_and_verified": 27,
+  "four_policy_results_rebuilt_and_verified": 27,
+  "engine_execution_windows_checked": 216,
+  "overlapping_engine_execution_windows": 0,
+  "exact_input_matched_cells_by_session_count": {
+    "16": 9,
+    "4": 9,
+    "64": 9
+  },
+  "elapsed_wall_seconds_from_targeted_launch": 91581.0,
+  "verified_reductions": [
+    "qualified-cell-costs.csv",
+    "qualified-by-geometry.csv"
+  ],
+  "archive_sha256_before_this_record": {
+    "attempts.csv": "0f4c66297f17586e458a6164f1fffbff22a630e119df82c11f25923af7a69750",
+    "campaign-status.csv": "01da4008eb8b03ae28fe4cccc52be5b75c3284b2886e8ca3fc0f96ee8d4b376a",
+    "coverage.csv": "a8b3ca2842ccae33cf6e23d240d1e7abc850a0605b3ae11dc929fff829aeb029",
+    "coverage.pdf": "fea781552ca415941e3cd4b41e805d9e0a0e2c8edbdee4a02177f86a999e74ac",
+    "first-turn-agreement.csv": "5486fd40f7074eeffc2c2748f1e37574b76d7fb86bd81ace899cfbb10f876dcb",
+    "matrix-phase-status.csv": "95d927fb486c6fe660bc67d9de6a4aa1c383d5cff273abcdc1be03fda6354d3f",
+    "plan.json": "bde779815aa0f647751b5f2f3ce5ba97acbd82b5d4751c8fb9f03a278e8c2256",
+    "qualified-by-geometry.csv": "b2b85c99552e55338785b0dabfe572e1faa95e9378bf2b53a62341fa10022aeb",
+    "qualified-cell-costs.csv": "0b8a4678eadf5de0190367bf095c45dd1a11a584512aaa63d4126fc30481ea52",
+    "summary.json": "c19cb0bd81a565e869079608de4fb5624ef9b7c6e4f194396cc4b15d1c900a38",
+    "targeted-comparison.json": "977d3cbfe4e1dd5f420cb980974e1e84b7ed2395383fdf7988e77e41beeeec64",
+    "targeted-phase-status.csv": "bd377218e034955833aa0a473f56a0f5683648ffa79564bbd99c1d3415297d54"
+  }
+}

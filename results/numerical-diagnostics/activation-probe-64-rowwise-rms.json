@@ -1,0 +1,395 @@
+{
+  "plan": {
+    "sessions": 64,
+    "prefix_tokens": 2048,
+    "policy": "D0",
+    "seeds": [
+      1
+    ],
+    "gpu_probe": true,
+    "layer_probe": true,
+    "probe_sessions": "s020,s022,s043",
+    "rowwise_residual_norm": true,
+    "memory": false,
+    "pre_forward": "1",
+    "batch_invariant": "1",
+    "replicates": [
+      1
+    ],
+    "phase_timeout_seconds": 1800,
+    "gpu": "NVIDIA GB10",
+    "cuda_reported_total_bytes": 130661068800,
+    "archives": {
+      "1": "experiments/SPARK-E7-SCALE/results/raw/matrix-EXopHgEo/scale-64-2048-1-5aokq7d8/D0"
+    }
+  },
+  "changed_outputs_by_route_vs_archived_baseline": {
+    "writer": [
+      "s007",
+      "s015",
+      "s018",
+      "s040",
+      "s043",
+      "s047",
+      "s052"
+    ],
+    "reader": [
+      "s007",
+      "s015",
+      "s018",
+      "s022",
+      "s040",
+      "s047",
+      "s052"
+    ]
+  },
+  "first_turn_writer_reader_mismatches": [],
+  "authenticated_read_tokens_per_focal_request": 2304,
+  "cases": {
+    "s020": {
+      "outputs": [
+        [
+          198,
+          197,
+          197,
+          3224
+        ],
+        [
+          198,
+          197,
+          197,
+          3224
+        ]
+      ],
+      "first_different_generation_index": null,
+      "gpu_kv_before_last_query_vs_full_prefill": {
+        "different_blocks": 0,
+        "different_blocks_before_last": 0,
+        "first_layer_block": null,
+        "different_layer_blocks": []
+      },
+      "gpu_kv_after_last_query_vs_full_prefill": {
+        "different_blocks": 0,
+        "different_blocks_before_last": 0,
+        "first_layer_block": null,
+        "different_layer_blocks": []
+      },
+      "aligned_steps": [
+        {
+          "step": 0,
+          "history": [],
+          "scheduled_queries": [
+            2304,
+            1
+          ],
+          "position": 2303,
+          "candidate_logits_compute_disk": {
+            "198": [
+              12.5625,
+              12.5625
+            ],
+            "16": [
+              8.6875,
+              8.6875
+            ],
+            "17": [
+              9.0,
+              9.0
+            ],
+            "197": [
+              10.3125,
+              10.3125
+            ],
+            "319": [
+              11.4375,
+              11.4375
+            ],
+            "2529": [
+              11.25,
+              11.25
+            ]
+          },
+          "activation_sha256": [
+            "1a9d4ffa65d882b393084afc7f33761ee5f96ef873b0e0b825a912dfed594153",
+            "1a9d4ffa65d882b393084afc7f33761ee5f96ef873b0e0b825a912dfed594153"
+          ],
+          "first_differing_activation": null,
+          "differing_layers_by_stage": {}
+        },
+        {
+          "step": 1,
+          "history": [
+            198
+          ],
+          "scheduled_queries": [
+            1,
+            1
+          ],
+          "position": 2304,
+          "candidate_logits_compute_disk": {
+            "197": [
+              11.375,
+              11.375
+            ],
+            "16": [
+              8.25,
+              8.25
+            ],
+            "17": [
+              8.1875,
+              8.1875
+            ],
+            "198": [
+              8.9375,
+              8.9375
+            ],
+            "319": [
+              9.5,
+              9.5
+            ],
+            "2529": [
+              11.375,
+              11.375
+            ]
+          },
+          "activation_sha256": [
+            "f157b0d3ec926c284125a63999c968776cec7f22175c143a3ac185ddb64e1217",
+            "f157b0d3ec926c284125a63999c968776cec7f22175c143a3ac185ddb64e1217"
+          ],
+          "first_differing_activation": null,
+          "differing_layers_by_stage": {}
+        }
+      ]
+    },
+    "s022": {
+      "outputs": [
+        [
+          198,
+          2529,
+          2529,
+          2529
+        ],
+        [
+          198,
+          2529,
+          2529,
+          2529
+        ]
+      ],
+      "first_different_generation_index": null,
+      "gpu_kv_before_last_query_vs_full_prefill": {
+        "different_blocks": 0,
+        "different_blocks_before_last": 0,
+        "first_layer_block": null,
+        "different_layer_blocks": []
+      },
+      "gpu_kv_after_last_query_vs_full_prefill": {
+        "different_blocks": 0,
+        "different_blocks_before_last": 0,
+        "first_layer_block": null,
+        "different_layer_blocks": []
+      },
+      "aligned_steps": [
+        {
+          "step": 0,
+          "history": [],
+          "scheduled_queries": [
+            2304,
+            1
+          ],
+          "position": 2303,
+          "candidate_logits_compute_disk": {
+            "198": [
+              11.8125,
+              11.8125
+            ],
+            "16": [
+              9.25,
+              9.25
+            ],
+            "17": [
+              9.375,
+              9.375
+            ],
+            "197": [
+              10.25,
+              10.25
+            ],
+            "319": [
+              11.6875,
+              11.6875
+            ],
+            "2529": [
+              11.75,
+              11.75
+            ]
+          },
+          "activation_sha256": [
+            "335a7df341ecdf876bac26ead6567d4d00d2634b3d699f57128667f0066d7e4a",
+            "335a7df341ecdf876bac26ead6567d4d00d2634b3d699f57128667f0066d7e4a"
+          ],
+          "first_differing_activation": null,
+          "differing_layers_by_stage": {}
+        },
+        {
+          "step": 1,
+          "history": [
+            198
+          ],
+          "scheduled_queries": [
+            1,
+            1
+          ],
+          "position": 2304,
+          "candidate_logits_compute_disk": {
+            "2529": [
+              11.25,
+              11.25
+            ],
+            "16": [
+              8.375,
+              8.375
+            ],
+            "17": [
+              8.1875,
+              8.1875
+            ],
+            "197": [
+              11.1875,
+              11.1875
+            ],
+            "198": [
+              8.5,
+              8.5
+            ],
+            "319": [
+              9.9375,
+              9.9375
+            ]
+          },
+          "activation_sha256": [
+            "0a02e3e3c0fd45d46d2fc80f3e1d627508ffc693c96b04f724f639c9ede8d825",
+            "0a02e3e3c0fd45d46d2fc80f3e1d627508ffc693c96b04f724f639c9ede8d825"
+          ],
+          "first_differing_activation": null,
+          "differing_layers_by_stage": {}
+        }
+      ]
+    },
+    "s043": {
+      "outputs": [
+        [
+          198,
+          2529,
+          2529,
+          2529
+        ],
+        [
+          198,
+          2529,
+          2529,
+          2529
+        ]
+      ],
+      "first_different_generation_index": null,
+      "gpu_kv_before_last_query_vs_full_prefill": {
+        "different_blocks": 0,
+        "different_blocks_before_last": 0,
+        "first_layer_block": null,
+        "different_layer_blocks": []
+      },
+      "gpu_kv_after_last_query_vs_full_prefill": {
+        "different_blocks": 0,
+        "different_blocks_before_last": 0,
+        "first_layer_block": null,
+        "different_layer_blocks": []
+      },
+      "aligned_steps": [
+        {
+          "step": 0,
+          "history": [],
+          "scheduled_queries": [
+            2304,
+            1
+          ],
+          "position": 2303,
+          "candidate_logits_compute_disk": {
+            "198": [
+              11.5,
+              11.5
+            ],
+            "16": [
+              8.4375,
+              8.4375
+            ],
+            "17": [
+              8.75,
+              8.75
+            ],
+            "197": [
+              8.8125,
+              8.8125
+            ],
+            "319": [
+              11.5,
+              11.5
+            ],
+            "2529": [
+              11.25,
+              11.25
+            ]
+          },
+          "activation_sha256": [
+            "486acf7f3c32f6707e10c17cb6fbde29187376d2ba983962dd2f9376eb37d83e",
+            "486acf7f3c32f6707e10c17cb6fbde29187376d2ba983962dd2f9376eb37d83e"
+          ],
+          "first_differing_activation": null,
+          "differing_layers_by_stage": {}
+        },
+        {
+          "step": 1,
+          "history": [
+            198
+          ],
+          "scheduled_queries": [
+            1,
+            1
+          ],
+          "position": 2304,
+          "candidate_logits_compute_disk": {
+            "2529": [
+              11.1875,
+              11.1875
+            ],
+            "16": [
+              7.90625,
+              7.90625
+            ],
+            "17": [
+              7.84375,
+              7.84375
+            ],
+            "197": [
+              10.6875,
+              10.6875
+            ],
+            "198": [
+              8.4375,
+              8.4375
+            ],
+            "319": [
+              10.25,
+              10.25
+            ]
+          },
+          "activation_sha256": [
+            "28c379b08c7ca13e1d97b40b58e26d67f62b40b116796074dee0b565341ca6aa",
+            "28c379b08c7ca13e1d97b40b58e26d67f62b40b116796074dee0b565341ca6aa"
+          ],
+          "first_differing_activation": null,
+          "differing_layers_by_stage": {}
+        }
+      ]
+    }
+  }
+}

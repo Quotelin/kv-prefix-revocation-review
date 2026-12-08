@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {"prompt_tokens": 128, "reuse_tokens": [0, 16, 64, 128], "purpose": "short fixed overhead"},
+    {"prompt_tokens": 512, "reuse_tokens": [0, 64, 256, 512], "purpose": "short fixed overhead"},
+    {"prompt_tokens": 2048, "reuse_tokens": [0, 16, 128, 512, 1024, 2048], "purpose": "fixed-total reuse sweep and 2K bridge"},
+    {"prompt_tokens": 8192, "reuse_tokens": [0, 2048, 8192], "purpose": "fixed reusable 2K and 8K bridge"},
+    {"prompt_tokens": 16384, "reuse_tokens": [0, 4096, 16384], "purpose": "long-context partial and full reuse"},
+    {"prompt_tokens": 23552, "reuse_tokens": [23552], "purpose": "near configured GPU token pool"}
+  ],
+  "pair_order_seed": 3811
+}

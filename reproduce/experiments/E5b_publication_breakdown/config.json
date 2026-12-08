@@ -1,0 +1,17 @@
+{
+  "prompt_tokens": 2048,
+  "warmup_seed": 1701,
+  "measured_seeds": [11, 23, 37],
+  "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "vllm": "0.26.0",
+  "dtype": "bfloat16",
+  "completion": "first secondary-tier store submission to EngineCore acknowledgment of the complete checkpoint",
+  "route_orders": [
+    ["native", "native-sync", "protected"],
+    ["protected", "native-sync", "native"],
+    ["native-sync", "protected", "native"],
+    ["native", "protected", "native-sync"],
+    ["protected", "native", "native-sync"],
+    ["native-sync", "native", "protected"]
+  ]
+}

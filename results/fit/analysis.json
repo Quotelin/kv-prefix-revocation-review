@@ -1,0 +1,134 @@
+{
+  "clean_bootstrap": {
+    "process_pairs": 4,
+    "prompt_seeds_per_pair": 3,
+    "pairs_by_first_restore": {
+      "stock": 2,
+      "managed": 2
+    },
+    "resampling_unit": "joint median across matched prompt seeds for each process pair; stratified by first restore",
+    "seed": 49217,
+    "draws": 10000,
+    "source": "experiments/SPARK-E5/results/clean-confirmation/paired-samples.csv",
+    "metrics": {
+      "stock_restore_ms": {
+        "median": 128.201108,
+        "order_stratified_percentile_95_interval": [
+          126.577473,
+          128.656114
+        ],
+        "process_pair_medians": [
+          130.774973,
+          131.684985,
+          125.627243,
+          122.379973
+        ]
+      },
+      "managed_restore_ms": {
+        "median": 253.119974,
+        "order_stratified_percentile_95_interval": [
+          245.2724705,
+          255.0738895
+        ],
+        "process_pair_medians": [
+          251.543381,
+          254.696567,
+          255.451212,
+          239.00156
+        ]
+      },
+      "recompute_ms": {
+        "median": 427.398065,
+        "order_stratified_percentile_95_interval": [
+          424.6130855,
+          430.109836
+        ],
+        "process_pair_medians": [
+          421.713173,
+          427.283132,
+          427.512998,
+          432.93654
+        ]
+      },
+      "protected_minus_recompute_ms": {
+        "median": -172.32417550000002,
+        "order_stratified_percentile_95_interval": [
+          -183.10020250000002,
+          -171.95728549999998
+        ],
+        "process_pair_medians": [
+          -171.85278499999998,
+          -172.58656500000004,
+          -172.06178599999998,
+          -193.61384
+        ]
+      },
+      "protected_minus_native_ms": {
+        "median": 121.47684050000001,
+        "order_stratified_percentile_95_interval": [
+          117.90789350000001,
+          128.0514505
+        ],
+        "process_pair_medians": [
+          119.19420000000002,
+          123.759481,
+          132.34341999999998,
+          116.621587
+        ]
+      }
+    }
+  },
+  "payload_check": {
+    "config_sha256": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 8,
+    "head_dim": 128,
+    "bf16_element_bytes": 2,
+    "kv_bytes_per_token": 147456,
+    "prefix_tokens": 2048,
+    "prefix_bytes": 301989888,
+    "prefix_mib": 288.0,
+    "seal_GB_per_second": 6.653,
+    "seal_rate_source": "experiments/SPARK-E5-SUPPLEMENT/ablation/spark-arm-aes-gcm-cpu-5.csv",
+    "ideal_seal_ms": 45.391535848489404
+  },
+  "host_fit": {
+    "prompt_tokens": 2048,
+    "route": "logical host tier",
+    "input": "experiments/SPARK-PREFIX-CONTROLS/results/crossover/crossover-summary.csv",
+    "prefill_proxy_source": "experiments/SPARK-PREFIX-CONTROLS/results/cpu/cpu-summary.csv",
+    "fit_samples": [
+      {
+        "prefix_tokens": 16,
+        "observed_ms": 1.5246779999999944,
+        "predicted_ms": 10.925069172413766
+      },
+      {
+        "prefix_tokens": 128,
+        "observed_ms": -8.754980999999987,
+        "predicted_ms": -12.054542172413822
+      },
+      {
+        "prefix_tokens": 512,
+        "observed_ms": -78.108993,
+        "predicted_ms": -90.84178106896555
+      },
+      {
+        "prefix_tokens": 1024,
+        "observed_ms": -202.52339100000003,
+        "predicted_ms": -195.89143293103453
+      }
+    ],
+    "intercept_ms": 14.207870793103421,
+    "combined_slope_ms_per_token": -0.20517510129310346,
+    "predicted_break_even_tokens": 69.24753882688098,
+    "prefill_proxy_tokens_per_ms": 4.585080861206962,
+    "conditional_host_rate_GB_per_second": 11.409858769611748,
+    "held_out": {
+      "prefix_tokens": 2048,
+      "observed_ms": -327.67710700000003,
+      "predicted_ms": -405.99073665517244,
+      "absolute_error_ms": 78.3136296551724
+    }
+  }
+}

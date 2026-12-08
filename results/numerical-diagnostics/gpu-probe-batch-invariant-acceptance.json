@@ -1,0 +1,26 @@
+[
+  {
+    "seed": 1,
+    "writer_reader_mismatches": [],
+    "verified_resident_controls": [
+      "s005",
+      "s015"
+    ],
+    "writer_resident_mismatches": [],
+    "all_writer_differences_vs_original": [
+      "s007"
+    ],
+    "focal_writer_differences_vs_original": []
+  },
+  {
+    "seed": 2,
+    "writer_reader_mismatches": [],
+    "verified_resident_controls": [
+      "s005",
+      "s015"
+    ],
+    "writer_resident_mismatches": [],
+    "all_writer_differences_vs_original": [],
+    "focal_writer_differences_vs_original": []
+  }
+]

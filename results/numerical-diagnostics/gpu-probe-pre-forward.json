@@ -1,0 +1,1222 @@
+[
+  {
+    "seed": 1,
+    "session": "s005",
+    "routes": [
+      "compute",
+      "disk"
+    ],
+    "prompt_sources": [
+      {
+        "computed": 2304,
+        "gpu": 0,
+        "connector": 0
+      },
+      {
+        "computed": 0,
+        "gpu": 0,
+        "connector": 2304
+      }
+    ],
+    "outputs": [
+      [
+        17153,
+        8,
+        220,
+        16
+      ],
+      [
+        17153,
+        8,
+        220,
+        17
+      ]
+    ],
+    "outputs_match_archive": [
+      true,
+      true
+    ],
+    "first_different_output_index": 3,
+    "prompt_kv_after_first_forward": {
+      "different_blocks": 36,
+      "different_blocks_before_last": 0,
+      "first_layer_block": [
+        0,
+        143
+      ],
+      "different_layer_blocks": [
+        [
+          0,
+          143
+        ],
+        [
+          1,
+          143
+        ],
+        [
+          2,
+          143
+        ],
+        [
+          3,
+          143
+        ],
+        [
+          4,
+          143
+        ],
+        [
+          5,
+          143
+        ],
+        [
+          6,
+          143
+        ],
+        [
+          7,
+          143
+        ],
+        [
+          8,
+          143
+        ],
+        [
+          9,
+          143
+        ],
+        [
+          10,
+          143
+        ],
+        [
+          11,
+          143
+        ],
+        [
+          12,
+          143
+        ],
+        [
+          13,
+          143
+        ],
+        [
+          14,
+          143
+        ],
+        [
+          15,
+          143
+        ],
+        [
+          16,
+          143
+        ],
+        [
+          17,
+          143
+        ],
+        [
+          18,
+          143
+        ],
+        [
+          19,
+          143
+        ],
+        [
+          20,
+          143
+        ],
+        [
+          21,
+          143
+        ],
+        [
+          22,
+          143
+        ],
+        [
+          23,
+          143
+        ],
+        [
+          24,
+          143
+        ],
+        [
+          25,
+          143
+        ],
+        [
+          26,
+          143
+        ],
+        [
+          27,
+          143
+        ],
+        [
+          28,
+          143
+        ],
+        [
+          29,
+          143
+        ],
+        [
+          30,
+          143
+        ],
+        [
+          31,
+          143
+        ],
+        [
+          32,
+          143
+        ],
+        [
+          33,
+          143
+        ],
+        [
+          34,
+          143
+        ],
+        [
+          35,
+          143
+        ]
+      ]
+    },
+    "right_kv_before_first_forward_vs_left_after": {
+      "different_blocks": 0,
+      "different_blocks_before_last": 0,
+      "first_layer_block": null,
+      "different_layer_blocks": []
+    },
+    "first_query_geometry": [
+      {
+        "scheduled": 2304,
+        "positions": [
+          0,
+          2303
+        ],
+        "seq_len": 2304,
+        "computed_before": 0
+      },
+      {
+        "scheduled": 1,
+        "positions": [
+          2303,
+          2303
+        ],
+        "seq_len": 2304,
+        "computed_before": 2303
+      }
+    ],
+    "logits_step": 3,
+    "previous_generated_tokens": [
+      17153,
+      8,
+      220
+    ],
+    "candidate_logits": [
+      {
+        "16": 14.625,
+        "17": 14.625
+      },
+      {
+        "16": 14.5625,
+        "17": 14.625
+      }
+    ],
+    "candidate_margin": [
+      0.0,
+      0.0625
+    ],
+    "top_candidates": [
+      [
+        [
+          16,
+          14.625
+        ],
+        [
+          17,
+          14.625
+        ],
+        [
+          15,
+          14.125
+        ],
+        [
+          18,
+          13.875
+        ],
+        [
+          19,
+          13.6875
+        ],
+        [
+          24,
+          13.625
+        ],
+        [
+          8563,
+          13.4375
+        ],
+        [
+          22,
+          13.4375
+        ]
+      ],
+      [
+        [
+          17,
+          14.625
+        ],
+        [
+          16,
+          14.5625
+        ],
+        [
+          15,
+          14.0625
+        ],
+        [
+          18,
+          13.8125
+        ],
+        [
+          19,
+          13.6875
+        ],
+        [
+          24,
+          13.625
+        ],
+        [
+          8563,
+          13.375
+        ],
+        [
+          22,
+          13.375
+        ]
+      ]
+    ]
+  },
+  {
+    "seed": 1,
+    "session": "s015",
+    "routes": [
+      "compute",
+      "disk"
+    ],
+    "prompt_sources": [
+      {
+        "computed": 2304,
+        "gpu": 0,
+        "connector": 0
+      },
+      {
+        "computed": 0,
+        "gpu": 0,
+        "connector": 2304
+      }
+    ],
+    "outputs": [
+      [
+        319,
+        2529,
+        2529,
+        2529
+      ],
+      [
+        198,
+        2529,
+        2529,
+        2529
+      ]
+    ],
+    "outputs_match_archive": [
+      true,
+      true
+    ],
+    "first_different_output_index": 0,
+    "prompt_kv_after_first_forward": {
+      "different_blocks": 36,
+      "different_blocks_before_last": 0,
+      "first_layer_block": [
+        0,
+        143
+      ],
+      "different_layer_blocks": [
+        [
+          0,
+          143
+        ],
+        [
+          1,
+          143
+        ],
+        [
+          2,
+          143
+        ],
+        [
+          3,
+          143
+        ],
+        [
+          4,
+          143
+        ],
+        [
+          5,
+          143
+        ],
+        [
+          6,
+          143
+        ],
+        [
+          7,
+          143
+        ],
+        [
+          8,
+          143
+        ],
+        [
+          9,
+          143
+        ],
+        [
+          10,
+          143
+        ],
+        [
+          11,
+          143
+        ],
+        [
+          12,
+          143
+        ],
+        [
+          13,
+          143
+        ],
+        [
+          14,
+          143
+        ],
+        [
+          15,
+          143
+        ],
+        [
+          16,
+          143
+        ],
+        [
+          17,
+          143
+        ],
+        [
+          18,
+          143
+        ],
+        [
+          19,
+          143
+        ],
+        [
+          20,
+          143
+        ],
+        [
+          21,
+          143
+        ],
+        [
+          22,
+          143
+        ],
+        [
+          23,
+          143
+        ],
+        [
+          24,
+          143
+        ],
+        [
+          25,
+          143
+        ],
+        [
+          26,
+          143
+        ],
+        [
+          27,
+          143
+        ],
+        [
+          28,
+          143
+        ],
+        [
+          29,
+          143
+        ],
+        [
+          30,
+          143
+        ],
+        [
+          31,
+          143
+        ],
+        [
+          32,
+          143
+        ],
+        [
+          33,
+          143
+        ],
+        [
+          34,
+          143
+        ],
+        [
+          35,
+          143
+        ]
+      ]
+    },
+    "right_kv_before_first_forward_vs_left_after": {
+      "different_blocks": 0,
+      "different_blocks_before_last": 0,
+      "first_layer_block": null,
+      "different_layer_blocks": []
+    },
+    "first_query_geometry": [
+      {
+        "scheduled": 2304,
+        "positions": [
+          0,
+          2303
+        ],
+        "seq_len": 2304,
+        "computed_before": 0
+      },
+      {
+        "scheduled": 1,
+        "positions": [
+          2303,
+          2303
+        ],
+        "seq_len": 2304,
+        "computed_before": 2303
+      }
+    ],
+    "logits_step": 0,
+    "previous_generated_tokens": [],
+    "candidate_logits": [
+      {
+        "198": 11.6875,
+        "319": 11.75
+      },
+      {
+        "198": 11.75,
+        "319": 11.75
+      }
+    ],
+    "candidate_margin": [
+      0.0625,
+      0.0
+    ],
+    "top_candidates": [
+      [
+        [
+          319,
+          11.75
+        ],
+        [
+          198,
+          11.6875
+        ],
+        [
+          7660,
+          11.0
+        ],
+        [
+          271,
+          11.0
+        ],
+        [
+          2282,
+          11.0
+        ],
+        [
+          2529,
+          10.75
+        ],
+        [
+          3696,
+          10.6875
+        ],
+        [
+          83,
+          10.6875
+        ]
+      ],
+      [
+        [
+          198,
+          11.75
+        ],
+        [
+          319,
+          11.75
+        ],
+        [
+          271,
+          11.0625
+        ],
+        [
+          7660,
+          11.0
+        ],
+        [
+          2282,
+          10.9375
+        ],
+        [
+          2529,
+          10.8125
+        ],
+        [
+          83,
+          10.6875
+        ],
+        [
+          3696,
+          10.625
+        ]
+      ]
+    ]
+  },
+  {
+    "seed": 2,
+    "session": "s005",
+    "routes": [
+      "compute",
+      "disk"
+    ],
+    "prompt_sources": [
+      {
+        "computed": 2304,
+        "gpu": 0,
+        "connector": 0
+      },
+      {
+        "computed": 0,
+        "gpu": 0,
+        "connector": 2304
+      }
+    ],
+    "outputs": [
+      [
+        198,
+        2529,
+        2529,
+        2529
+      ],
+      [
+        198,
+        2529,
+        2529,
+        2529
+      ]
+    ],
+    "outputs_match_archive": [
+      true,
+      true
+    ],
+    "first_different_output_index": null,
+    "prompt_kv_after_first_forward": {
+      "different_blocks": 36,
+      "different_blocks_before_last": 0,
+      "first_layer_block": [
+        0,
+        143
+      ],
+      "different_layer_blocks": [
+        [
+          0,
+          143
+        ],
+        [
+          1,
+          143
+        ],
+        [
+          2,
+          143
+        ],
+        [
+          3,
+          143
+        ],
+        [
+          4,
+          143
+        ],
+        [
+          5,
+          143
+        ],
+        [
+          6,
+          143
+        ],
+        [
+          7,
+          143
+        ],
+        [
+          8,
+          143
+        ],
+        [
+          9,
+          143
+        ],
+        [
+          10,
+          143
+        ],
+        [
+          11,
+          143
+        ],
+        [
+          12,
+          143
+        ],
+        [
+          13,
+          143
+        ],
+        [
+          14,
+          143
+        ],
+        [
+          15,
+          143
+        ],
+        [
+          16,
+          143
+        ],
+        [
+          17,
+          143
+        ],
+        [
+          18,
+          143
+        ],
+        [
+          19,
+          143
+        ],
+        [
+          20,
+          143
+        ],
+        [
+          21,
+          143
+        ],
+        [
+          22,
+          143
+        ],
+        [
+          23,
+          143
+        ],
+        [
+          24,
+          143
+        ],
+        [
+          25,
+          143
+        ],
+        [
+          26,
+          143
+        ],
+        [
+          27,
+          143
+        ],
+        [
+          28,
+          143
+        ],
+        [
+          29,
+          143
+        ],
+        [
+          30,
+          143
+        ],
+        [
+          31,
+          143
+        ],
+        [
+          32,
+          143
+        ],
+        [
+          33,
+          143
+        ],
+        [
+          34,
+          143
+        ],
+        [
+          35,
+          143
+        ]
+      ]
+    },
+    "right_kv_before_first_forward_vs_left_after": {
+      "different_blocks": 0,
+      "different_blocks_before_last": 0,
+      "first_layer_block": null,
+      "different_layer_blocks": []
+    },
+    "first_query_geometry": [
+      {
+        "scheduled": 2304,
+        "positions": [
+          0,
+          2303
+        ],
+        "seq_len": 2304,
+        "computed_before": 0
+      },
+      {
+        "scheduled": 1,
+        "positions": [
+          2303,
+          2303
+        ],
+        "seq_len": 2304,
+        "computed_before": 2303
+      }
+    ],
+    "logits_step": 0,
+    "previous_generated_tokens": [],
+    "candidate_logits": [
+      {
+        "198": 12.4375
+      },
+      {
+        "198": 12.5
+      }
+    ],
+    "candidate_margin": [
+      0.0,
+      0.0
+    ],
+    "top_candidates": [
+      [
+        [
+          198,
+          12.4375
+        ],
+        [
+          271,
+          11.75
+        ],
+        [
+          220,
+          11.0
+        ],
+        [
+          13,
+          11.0
+        ],
+        [
+          319,
+          10.75
+        ],
+        [
+          2529,
+          10.6875
+        ],
+        [
+          17642,
+          10.625
+        ],
+        [
+          871,
+          10.1875
+        ]
+      ],
+      [
+        [
+          198,
+          12.5
+        ],
+        [
+          271,
+          11.8125
+        ],
+        [
+          220,
+          11.0625
+        ],
+        [
+          13,
+          11.0625
+        ],
+        [
+          319,
+          10.8125
+        ],
+        [
+          2529,
+          10.75
+        ],
+        [
+          17642,
+          10.6875
+        ],
+        [
+          871,
+          10.25
+        ]
+      ]
+    ]
+  },
+  {
+    "seed": 2,
+    "session": "s015",
+    "routes": [
+      "compute",
+      "disk"
+    ],
+    "prompt_sources": [
+      {
+        "computed": 2304,
+        "gpu": 0,
+        "connector": 0
+      },
+      {
+        "computed": 0,
+        "gpu": 0,
+        "connector": 2304
+      }
+    ],
+    "outputs": [
+      [
+        198,
+        334,
+        29110,
+        334
+      ],
+      [
+        198,
+        334,
+        29110,
+        334
+      ]
+    ],
+    "outputs_match_archive": [
+      true,
+      true
+    ],
+    "first_different_output_index": null,
+    "prompt_kv_after_first_forward": {
+      "different_blocks": 36,
+      "different_blocks_before_last": 0,
+      "first_layer_block": [
+        0,
+        143
+      ],
+      "different_layer_blocks": [
+        [
+          0,
+          143
+        ],
+        [
+          1,
+          143
+        ],
+        [
+          2,
+          143
+        ],
+        [
+          3,
+          143
+        ],
+        [
+          4,
+          143
+        ],
+        [
+          5,
+          143
+        ],
+        [
+          6,
+          143
+        ],
+        [
+          7,
+          143
+        ],
+        [
+          8,
+          143
+        ],
+        [
+          9,
+          143
+        ],
+        [
+          10,
+          143
+        ],
+        [
+          11,
+          143
+        ],
+        [
+          12,
+          143
+        ],
+        [
+          13,
+          143
+        ],
+        [
+          14,
+          143
+        ],
+        [
+          15,
+          143
+        ],
+        [
+          16,
+          143
+        ],
+        [
+          17,
+          143
+        ],
+        [
+          18,
+          143
+        ],
+        [
+          19,
+          143
+        ],
+        [
+          20,
+          143
+        ],
+        [
+          21,
+          143
+        ],
+        [
+          22,
+          143
+        ],
+        [
+          23,
+          143
+        ],
+        [
+          24,
+          143
+        ],
+        [
+          25,
+          143
+        ],
+        [
+          26,
+          143
+        ],
+        [
+          27,
+          143
+        ],
+        [
+          28,
+          143
+        ],
+        [
+          29,
+          143
+        ],
+        [
+          30,
+          143
+        ],
+        [
+          31,
+          143
+        ],
+        [
+          32,
+          143
+        ],
+        [
+          33,
+          143
+        ],
+        [
+          34,
+          143
+        ],
+        [
+          35,
+          143
+        ]
+      ]
+    },
+    "right_kv_before_first_forward_vs_left_after": {
+      "different_blocks": 0,
+      "different_blocks_before_last": 0,
+      "first_layer_block": null,
+      "different_layer_blocks": []
+    },
+    "first_query_geometry": [
+      {
+        "scheduled": 2304,
+        "positions": [
+          0,
+          2303
+        ],
+        "seq_len": 2304,
+        "computed_before": 0
+      },
+      {
+        "scheduled": 1,
+        "positions": [
+          2303,
+          2303
+        ],
+        "seq_len": 2304,
+        "computed_before": 2303
+      }
+    ],
+    "logits_step": 0,
+    "previous_generated_tokens": [],
+    "candidate_logits": [
+      {
+        "198": 13.0
+      },
+      {
+        "198": 13.0
+      }
+    ],
+    "candidate_margin": [
+      0.0,
+      0.0
+    ],
+    "top_candidates": [
+      [
+        [
+          198,
+          13.0
+        ],
+        [
+          271,
+          12.1875
+        ],
+        [
+          220,
+          11.5625
+        ],
+        [
+          319,
+          11.0625
+        ],
+        [
+          17642,
+          10.6875
+        ],
+        [
+          11,
+          10.5625
+        ],
+        [
+          2529,
+          10.5625
+        ],
+        [
+          13,
+          10.5
+        ]
+      ],
+      [
+        [
+          198,
+          13.0
+        ],
+        [
+          271,
+          12.125
+        ],
+        [
+          220,
+          11.5625
+        ],
+        [
+          319,
+          11.0625
+        ],
+        [
+          17642,
+          10.6875
+        ],
+        [
+          11,
+          10.5625
+        ],
+        [
+          2529,
+          10.5625
+        ],
+        [
+          13,
+          10.5
+        ]
+      ]
+    ]
+  }
+]

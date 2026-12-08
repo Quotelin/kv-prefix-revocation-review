@@ -1,0 +1,33 @@
+{
+  "run": "support-3PImyTex",
+  "engine_pids": {
+    "writer": [
+      "211"
+    ],
+    "reader": [
+      "619"
+    ]
+  },
+  "revocation": {
+    "a_tickets_denied": 2,
+    "b_admissions_unchanged": 2,
+    "token_index_unchanged": true,
+    "no_session_key_mirrors_created": true,
+    "retained_object_files": 319
+  },
+  "authoritative_token_records": 319,
+  "physical_content_files": 319,
+  "application_writer_bytes": 752624356,
+  "inventory": {
+    "writer": {
+      "inventory_files": 319,
+      "inventory_logical_bytes": 752624356,
+      "inventory_allocated_bytes": 753922048
+    },
+    "reader": {
+      "inventory_files": 319,
+      "inventory_logical_bytes": 752624356,
+      "inventory_allocated_bytes": 753922048
+    }
+  }
+}

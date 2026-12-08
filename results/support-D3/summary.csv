@@ -1,0 +1,5 @@
+placement,endpoint,a_logical_source_blocks,b_logical_source_blocks,a_physical_source_blocks,b_physical_source_blocks,stock_action_ids_equal,ttft_ms,read_blocks,application_read_bytes,read_worker_service_ms,connector_tokens,computed_tokens,gpu_tokens
+low,new_session,20,0,20,0,True,376.709973,20,47186480,60.139598,320,1467,0
+low,same_session_restore,20,91,20,91,True,424.582825,111,261884964,327.785698,1776,11,0
+high,new_session,109,0,109,0,True,449.573373,109,257166316,345.875119,1744,43,0
+high,same_session_restore,109,2,109,2,True,389.717412,111,261884964,296.360259,1776,11,0

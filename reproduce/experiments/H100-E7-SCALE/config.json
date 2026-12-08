@@ -1,0 +1,16 @@
+{
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "vllm": "0.26.0",
+  "sessions": [4, 16, 64],
+  "approved_prefix_tokens": [2048, 8192, 32768],
+  "suffix_tokens": 256,
+  "turn_append_tokens": 16,
+  "turns": 4,
+  "block_tokens": 16,
+  "generation_tokens": 4,
+  "cpu_tier_bytes": 8589934592,
+  "gpu_memory_utilization": 0.48,
+  "policies": ["D0", "D1", "D2-user"],
+  "warmup_tokens": 256,
+  "phase_timeout_s": 1800
+}

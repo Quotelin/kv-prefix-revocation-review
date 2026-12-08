@@ -1,0 +1,8 @@
+{
+  "first_restore_by_round": ["stock", "managed", "managed", "stock"],
+  "bootstrap_seed": 49217,
+  "bootstrap_draws": 10000,
+  "probe_repeats": 8,
+  "probe_seed": 9217,
+  "stock_io_workers": 4
+}

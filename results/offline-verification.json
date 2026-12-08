@@ -1,0 +1,25 @@
+{
+  "recomputed_tables": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+  ],
+  "design_tables": [
+    1,
+    6
+  ],
+  "regenerated_figures": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "scale_qualified": {
+    "original": 12,
+    "combined": 27
+  },
+  "status": "PASS"
+}

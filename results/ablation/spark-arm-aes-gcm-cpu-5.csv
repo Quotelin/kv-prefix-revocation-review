@@ -1,0 +1,6 @@
+chunk_bytes,seal_GBps_median,open_GBps_median,repeats,machine,python
+262144,6.521,6.612,30,aarch64,3.13.9
+1048576,6.653,6.516,30,aarch64,3.13.9
+4194304,6.144,5.959,30,aarch64,3.13.9
+16777216,5.338,5.422,30,aarch64,3.13.9
+67108864,1.459,1.468,30,aarch64,3.13.9

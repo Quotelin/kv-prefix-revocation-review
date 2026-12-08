@@ -1,0 +1,15 @@
+{
+  "approved_prefix_tokens": 2048,
+  "private_tokens": 256,
+  "generation_tokens": 4,
+  "isolation_repeats": 3,
+  "isolation_seed": 1,
+  "sharing_tickets": 16,
+  "sharing_tenant_counts": [2, 4, 8],
+  "sharing_seeds": [1, 2, 3],
+  "phase_timeout_seconds": 1800,
+  "environment": {
+    "VLLM_BATCH_INVARIANT": "1",
+    "KVSEC_ROW_RESIDUAL_NORM": "1"
+  }
+}
